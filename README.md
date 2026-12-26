@@ -5,7 +5,7 @@
 ### Computer Engineering · Software Engineering track · UPC-FIB
 
 4th-year student at UPC-FIB (graduating 2028), based in Badalona / Barcelona.
-**Looking for a frontend internship** — afternoons, 20–25 h/week.
+**Looking for a full stack or software internship** — 20–25 h/week.
 
 [![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://github.com/joelng25/portfolio)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://github.com/joelng25?tab=repositories&language=typescript)
@@ -13,9 +13,8 @@
 [![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://github.com/joelng25?tab=repositories&language=c%2B%2B)
 [![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://github.com/pes2627q1-11-gei-upc/Caliu-FrontEnd)
 [![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)](https://github.com/joelng25/pulso-ciudadano)
-[![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)](https://github.com/pes2627q1-11-gei-upc/Caliu-FrontEnd)
 
-[Portfolio →](https://portfolio-joelng25s-projects.vercel.app/) · [LinkedIn →](https://www.linkedin.com/in/joel-novio) · [Email →](mailto:joelnogao625@gmail.com)
+[Portfolio →](https://portfolio-sigma-roan-wlb4xykmfi.vercel.app/) · [LinkedIn →](https://www.linkedin.com/in/joel-novio) · [Email →](mailto:joelnogao625@gmail.com)
 
 </div>
 
@@ -33,7 +32,7 @@ My personal site in English, Catalan and Spanish, with light/dark themes and CV 
 
 **React · TypeScript · Vite · Tailwind CSS · Vercel**
 
-[View repository →](https://github.com/joelng25/portfolio) · [Live site →](https://portfolio-joelng25s-projects.vercel.app/)
+[View repository →](https://github.com/joelng25/portfolio) · [Live site →](https://portfolio-sigma-roan-wlb4xykmfi.vercel.app/)
 
 </td>
 <td width="50%" valign="top">
