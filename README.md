@@ -97,7 +97,7 @@ Terminal task manager with JSON persistence and a GoogleTest suite.
 </tr>
 </table>
 
-**Also built:** [Lingua Check](https://github.com/joelng25/lingua-check) (Chrome extension for spelling and grammar with LanguageTool) · [Number Guessing Game CLI](https://github.com/joelng25/Number-Guessing-Game-CLI) (C++) · [Basic Calculator](https://github.com/joelng25/basic-calculator) (Python, Tkinter).
+**Also built:** [Lingua Check](https://github.com/joelng25/lingua-check) (Chrome extension for local spelling checks in Catalan, Spanish and American English) · [Number Guessing Game CLI](https://github.com/joelng25/Number-Guessing-Game-CLI) (C++) · [Basic Calculator](https://github.com/joelng25/basic-calculator) (Python, Tkinter).
 
 ## Contact
 
